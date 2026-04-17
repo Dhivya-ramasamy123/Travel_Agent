@@ -2,3 +2,5 @@
 venv/
 AI_Travel_Planner.egg-info/
 logs/
+__pycache__/
+*.pyc
