@@ -1,5 +1,4 @@
 .env
 venv/
 AI_Travel_Planner.egg-info/
-__pycache__ /
 logs/
